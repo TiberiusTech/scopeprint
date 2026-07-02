@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="ScopePrint Studio logo">
+  <defs>
+    <linearGradient id="g" x1="18" y1="16" x2="110" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#000" flood-opacity=".25"/>
+    </filter>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="#0b1020"/>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#g)" opacity=".14"/>
+  <g fill="none" stroke="url(#g)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" filter="url(#soft)"><rect x="34" y="31" width="60" height="66" rx="10"/><path d="M46 49h36M46 65h26M46 81h36"/><path d="M76 65l16 16M92 65L76 81"/></g>
+</svg>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ScopePrint - scope and proposal builder for freelance projects.">
+  <title>ScopePrint</title>
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<main class="app">
+
+  <header class="top">
+    <a class="brand" href="#">
+      <img src="assets/brand/logo.svg" alt="ScopePrint logo">
+      <div>
+        <strong>ScopePrint</strong>
+        <span>Proposal clarity for freelancers</span>
+      </div>
+    </a>
+    <button id="copy" class="btn">Copy proposal</button>
+  </header>
+
+  <section class="hero panel">
+    <div>
+      <h1>Turn vague client requests into clean scope.</h1>
+      <p class="lead">
+        Collect the brief, tick the deliverables, set the complexity — and
+        get a client-ready Markdown proposal with a delivery estimate and a
+        scope-control clause built in.
+      </p>
+    </div>
+    <aside class="panel" style="padding:22px">
+      <h2>Where the time goes</h2>
+      <p class="muted">Rough phase weighting for the current selection. Updates as you change the form.</p>
+      <div id="map" class="scope-map"></div>
+    </aside>
+  </section>
+
+  <section class="grid4">
+    <article class="metric panel">
+      <span>Estimated days</span>
+      <strong id="days">0</strong>
+      <small>Working days</small>
+    </article>
+    <article class="metric panel">
+      <span>Scope risk</span>
+      <strong id="risk">0%</strong>
+      <small>Higher = trim the list</small>
+    </article>
+    <article class="metric panel">
+      <span>Deliverables</span>
+      <strong id="items">0</strong>
+      <small>Selected features</small>
+    </article>
+    <article class="metric panel">
+      <span>Output</span>
+      <strong>MD</strong>
+      <small>Proposal text</small>
+    </article>
+  </section>
+
+  <section class="layout">
+    <form class="panel">
+      <div class="section"><h2>Client brief</h2></div>
+      <div class="list">
+        <input id="client" placeholder="Client name" value="Demo Automotive Supplier">
+        <input id="project" placeholder="Project title" value="Maintenance dashboard prototype">
+        <textarea id="goal">Create a modern dashboard for maintenance tickets, line status and shift priorities.</textarea>
+        <select id="complexity">
+          <option value="1">Low complexity</option>
+          <option value="2" selected>Medium complexity</option>
+          <option value="3">High complexity</option>
+        </select>
+        <select id="revision">
+          <option value="1">1 revision day</option>
+          <option value="2" selected>2 revision days</option>
+          <option value="3">3 revision days</option>
+        </select>
+        <div class="checks">
+          <label class="check"><input type="checkbox" data-feature value="Responsive UI" checked> Responsive UI</label>
+          <label class="check"><input type="checkbox" data-feature value="Admin dashboard" checked> Admin dashboard</label>
+          <label class="check"><input type="checkbox" data-feature value="Authentication screens" checked> Authentication screens</label>
+          <label class="check"><input type="checkbox" data-feature value="Data export"> Data export</label>
+          <label class="check"><input type="checkbox" data-feature value="Client review flow"> Client review flow</label>
+          <label class="check"><input type="checkbox" data-feature value="Deployment notes"> Deployment notes</label>
+        </div>
+      </div>
+    </form>
+
+    <section class="panel">
+      <div class="section"><h2>Proposal preview</h2></div>
+      <div class="list"><pre id="proposal"></pre></div>
+    </section>
+  </section>
+
+  <footer>ScopePrint &middot; MIT license</footer>
+</main>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
